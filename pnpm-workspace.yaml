@@ -15,6 +15,7 @@ overrides:
   rolldown: $rolldown
   vite: 'workspace:*'
   debug: 'npm:obug@^1.0.2'
+  '@vitest/mocker@>=4.0.0 <4.1.12': '^4.1.12' # lockwright: GHSA-82fw-gwwq-j7x9, GHSA-qxg6-89mg-rqv8
 patchedDependencies:
   "sirv@3.0.2": "patches/sirv@3.0.2.patch"
   "chokidar@3.6.0": "patches/chokidar@3.6.0.patch"
