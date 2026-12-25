@@ -2839,7 +2839,7 @@ snapshots:
 				"debug": "obug@1.0.2",
 				"gensync": "1.0.0-beta.2",
 				"json5": "2.2.3",
-				"semver": "6.3.1",
+				"semver": "6.3.2",
 			},
 		},
 
@@ -2883,7 +2883,7 @@ snapshots:
 				"@babel/helper-validator-option": "7.29.17",
 				"browserslist": "4.29.6",
 				"lru-cache": "5.1.1",
-				"semver": "6.3.1",
+				"semver": "6.3.2",
 			},
 		},
 
@@ -2907,7 +2907,7 @@ snapshots:
 				"@babel/helper-replace-supers": "7.29.17",
 				"@babel/helper-skip-transparent-expression-wrappers": "7.29.17",
 				"@babel/traverse": "7.29.18",
-				"semver": "6.3.1",
+				"semver": "6.3.2",
 			},
 		},
 
@@ -2923,7 +2923,7 @@ snapshots:
 			"dependencies": {
 				"@babel/helper-annotate-as-pure": "7.29.17",
 				"regexpu-core": "6.5.5",
-				"semver": "6.3.1",
+				"semver": "6.3.2",
 			},
 		},
 
@@ -2939,7 +2939,7 @@ snapshots:
 			"dependencies": {
 				"@babel/helper-annotate-as-pure": "7.29.17",
 				"regexpu-core": "6.5.5",
-				"semver": "6.3.1",
+				"semver": "6.3.2",
 			},
 		},
 
@@ -4254,7 +4254,7 @@ snapshots:
 				"babel-plugin-polyfill-corejs3": "0.14.2",
 				"babel-plugin-polyfill-regenerator": "0.6.8",
 				"core-js-compat": "3.50.0",
-				"semver": "6.3.1",
+				"semver": "6.3.2",
 			},
 		},
 
@@ -6635,7 +6635,7 @@ snapshots:
 			"engines": {"node": ">=22"},
 			"dependencies": {
 				"@simple-libs/hosted-git-info": "2.0.0",
-				"semver": "7.8.5",
+				"semver": "7.8.6",
 			},
 		},
 
@@ -8765,7 +8765,7 @@ snapshots:
 			"dependencies": {
 				"@babel/compat-data": "7.29.17",
 				"@babel/helper-define-polyfill-provider": "0.6.8",
-				"semver": "6.3.1",
+				"semver": "6.3.2",
 			},
 		},
 
@@ -9574,7 +9574,7 @@ snapshots:
 				"eslint": ">=6.0.0",
 			},
 			"dependencies": {
-				"semver": "7.8.5",
+				"semver": "7.8.6",
 			},
 		},
 
@@ -9615,7 +9615,7 @@ snapshots:
 				"globrex": "0.1.2",
 				"ignore": "5.3.2",
 				"js-yaml": "5.5.0",
-				"semver": "7.8.5",
+				"semver": "7.8.6",
 			},
 		},
 
@@ -12865,13 +12865,13 @@ snapshots:
 			"integrity": "sha512-OwpTSOfy6xSs1+pwcNrv0RBMOzI39Lp3qQKUTPVVPRjCdNa5JH/oPRiqsesIskK8TVgmRiHwO4KXlV2Li9dANA==",
 		},
 
-		"semver@6.3.1": {
-			"integrity": "sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==",
+		"semver@6.3.2": {
+			"integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
 			"hasBin": true,
 		},
 
-		"semver@7.8.5": {
-			"integrity": "sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==",
+		"semver@7.8.6": {
+			"integrity": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==",
 			"engines": {"node": ">=10"},
 			"hasBin": true,
 		},
@@ -12935,7 +12935,7 @@ snapshots:
 			"dependencies": {
 				"@img/colour": "1.1.0",
 				"detect-libc": "2.1.2",
-				"semver": "7.8.5",
+				"semver": "7.8.6",
 			},
 			"optionalDependencies": {
 				"@img/sharp-darwin-arm64": "0.35.5",
